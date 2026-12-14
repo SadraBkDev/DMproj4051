@@ -1,0 +1,2407 @@
+{
+  "source": "tehran-metro-map-safarmarket.pdf (supplied map snapshot)",
+  "time_basis": "Varied simulated minimum travel times in seconds. The source map provides no measured travel times.",
+  "lines": {
+    "1": "red",
+    "2": "dark blue",
+    "3": "cyan",
+    "4": "yellow",
+    "5": "green",
+    "6": "pink",
+    "7": "purple"
+  },
+  "stations": [
+    {
+      "id": "abdol-abad",
+      "name": "Abdol Abad",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "aghdasiyeh",
+      "name": "Aghdasiyeh",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "ahang",
+      "name": "Ahang",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "ali-abad",
+      "name": "Ali Abad",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "allameh-jafari",
+      "name": "Allameh Jafari",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "amir-kabir",
+      "name": "Amir Kabir",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "ashrafi-esfahani",
+      "name": "Shahid Ashrafi Esfahani",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "atmosfer",
+      "name": "Atmosfer",
+      "lines": [
+        "5"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "ayatollah-kashani",
+      "name": "Ayatollah Kashani",
+      "lines": [
+        "4",
+        "6"
+      ],
+      "planned_lines": [
+        "4"
+      ]
+    },
+    {
+      "id": "azadegan",
+      "name": "Azadegan",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "bahar-shiraz",
+      "name": "Bahar Shiraz (Khanevadeh Hospital)",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "baharestan",
+      "name": "Baharestan",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "basij",
+      "name": "Basij",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "beryanak",
+      "name": "Beryanak",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "besat",
+      "name": "Be'sat",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "bimeh",
+      "name": "Bimeh",
+      "lines": [
+        "4",
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "boostan-e-goftegou",
+      "name": "Goftegou Park",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "boostan-e-laleh",
+      "name": "Laleh Park",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "borj-e-milad",
+      "name": "Tehran Milad Tower",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "chaharbagh",
+      "name": "Chaharbagh",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": [
+        "4"
+      ]
+    },
+    {
+      "id": "chehel-tan-e-doulab",
+      "name": "Chehel Tan-e Doulab",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "cheshmeh-ali",
+      "name": "Cheshmeh Ali",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": [
+        "6"
+      ]
+    },
+    {
+      "id": "chitgar",
+      "name": "Chitgar",
+      "lines": [
+        "5"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "darvazeh-dowlat",
+      "name": "Darvazeh Dowlat",
+      "lines": [
+        "1",
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "darvazeh-shemiran",
+      "name": "Darvazeh Shemiran",
+      "lines": [
+        "2",
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "doctor-habibollah",
+      "name": "Doctor Habibollah",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "dowlat-abad",
+      "name": "Shohada-ye Dowlat Abad",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "ebn-e-babviyeh",
+      "name": "Ebn-e Babviyeh",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": [
+        "6"
+      ]
+    },
+    {
+      "id": "ebn-e-sina",
+      "name": "Ebn-e Sina",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "elm-o-sanat",
+      "name": "Elm-o Sanat University",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "emam-ali-university",
+      "name": "Imam Ali University",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "emam-hossein",
+      "name": "Imam Hossein",
+      "lines": [
+        "2",
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "emam-khomeini",
+      "name": "Imam Khomeini",
+      "lines": [
+        "1",
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "enghelab",
+      "name": "Meydan-e Enghelab-e Eslami",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "eram-e-sabz",
+      "name": "Eram-e Sabz",
+      "lines": [
+        "4",
+        "5"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "fadak",
+      "name": "Fadak",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "farhangsara",
+      "name": "Farhangsara",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "ferdowsi",
+      "name": "Ferdowsi",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "garmdarreh",
+      "name": "Garmdarreh",
+      "lines": [
+        "5"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "ghaem",
+      "name": "Gha'em",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "gheytariyeh",
+      "name": "Gheytariyeh",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "gholhak",
+      "name": "Gholhak",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "golshahr",
+      "name": "Golshahr",
+      "lines": [
+        "5"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "haftom-e-tir",
+      "name": "Shohada-ye Haftom-e Tir",
+      "lines": [
+        "1",
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "haram-e-abdolazim",
+      "name": "Hazrat Abdolazim Shrine",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": [
+        "6"
+      ]
+    },
+    {
+      "id": "haram-e-motahhar",
+      "name": "Imam Khomeini Shrine",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "hasan-abad",
+      "name": "Hasan Abad",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "hefdah-e-shahrivar",
+      "name": "Shohada-ye Hefdah-e Shahrivar",
+      "lines": [
+        "6",
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "helal-ahmar",
+      "name": "Helal Ahmar",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "heravi",
+      "name": "Meydan-e Heravi",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "hossein-abad",
+      "name": "Hossein Abad",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "imam-khomeini-airport",
+      "name": "Imam Khomeini Airport",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "iran-khodro",
+      "name": "Iran Khodro",
+      "lines": [
+        "5"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "janbazan",
+      "name": "Janbazan",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "javadiyeh",
+      "name": "Javadiyeh",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "javanmard-e-ghassab",
+      "name": "Javanmard-e Ghassab",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "kahrizak",
+      "name": "Kahrizak",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "karaj",
+      "name": "Karaj",
+      "lines": [
+        "5"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "karegar",
+      "name": "Karegar",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "khajeh-abdollah",
+      "name": "Khajeh Abdollah-e Ansari",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "khayyam",
+      "name": "Khayyam",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "kiyan-shahr",
+      "name": "Kiyan Shahr",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "kohsar",
+      "name": "Shahid Arman Aliverdi (Kohsar)",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "komeyl",
+      "name": "Komeyl",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "mahdiyeh",
+      "name": "Mahdiyeh",
+      "lines": [
+        "3",
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "marzdaran",
+      "name": "Marzdaran",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "mehrabad-1-2",
+      "name": "Mehrabad Airport (Terminals 1 and 2)",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "mehrabad-4-6",
+      "name": "Mehrabad Airport (Terminals 4 and 6)",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "mellat",
+      "name": "Mellat",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "meydan-e-abdolazim",
+      "name": "Meydan-e Abdolazim",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": [
+        "6"
+      ]
+    },
+    {
+      "id": "meydan-e-azadi",
+      "name": "Meydan-e Azadi",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "meydan-e-ghiyam",
+      "name": "Meydan-e Ghiyam",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "meydan-e-horr",
+      "name": "Meydan-e Horr",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "meydan-e-jahad",
+      "name": "Meydan-e Jahad",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "meydan-e-ketab",
+      "name": "Meydan-e Ketab",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "meydan-e-khorasan",
+      "name": "Meydan-e Khorasan",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": [
+        "6"
+      ]
+    },
+    {
+      "id": "meydan-e-sanat",
+      "name": "Meydan-e Sanat",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "meydan-e-shohada",
+      "name": "Meydan-e Shohada",
+      "lines": [
+        "4",
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "meydan-e-vali-asr",
+      "name": "Meydan-e Hazrat-e Vali Asr",
+      "lines": [
+        "3",
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "mirdamad",
+      "name": "Mirdamad",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "mirza-shirazi",
+      "name": "Mirza-ye Shirazi",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "modafean-e-salamat",
+      "name": "Modafean-e Salamat",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "mohammad-shahr",
+      "name": "Mohammad Shahr",
+      "lines": [
+        "5"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "mohammadiyeh",
+      "name": "Meydan-e Mohammadiyeh",
+      "lines": [
+        "1",
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "moniriyeh",
+      "name": "Moniriyeh",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "mosalla",
+      "name": "Mosalla-ye Imam Khomeini",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "mowlavi",
+      "name": "Mowlavi",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "nabard",
+      "name": "Nabard",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "navab",
+      "name": "Shahid Navab-e Safavi",
+      "lines": [
+        "2",
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "nemat-abad",
+      "name": "Ne'mat Abad",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "nirou-havaei",
+      "name": "Nirou Havaei",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "nobonyad",
+      "name": "Nobonyad",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "ostad-moin",
+      "name": "Ostad Mo'in",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "palayeshgah",
+      "name": "Palayeshgah",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "panzdah-e-khordad",
+      "name": "Panzdah-e Khordad",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "parand",
+      "name": "Shahr-e Parand",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "payaneh-jonoub",
+      "name": "Payaneh Jonoub (South Terminal)",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "pirouzi",
+      "name": "Pirouzi",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "rahahan",
+      "name": "Rahahan (Central Railway Station)",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "roudaki",
+      "name": "Roudaki",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "sabalan",
+      "name": "Sabalan",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "sadeghiyeh",
+      "name": "Tehran (Sadeghiyeh)",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "sadi",
+      "name": "Sa'di",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "sarbaz",
+      "name": "Sarbaz",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": [
+        "6"
+      ]
+    },
+    {
+      "id": "sarsabz",
+      "name": "Sarsabz",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shademan",
+      "name": "Shademan",
+      "lines": [
+        "2",
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahed",
+      "name": "Shahed-Bagher Shahr",
+      "lines": [
+        "1",
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-bagheri",
+      "name": "Shahid Bagheri",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-beheshti",
+      "name": "Shahid Beheshti",
+      "lines": [
+        "1",
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-bokharaei",
+      "name": "Shahid Bokharaei",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-dadman",
+      "name": "Shahid Dadman",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-fakhrizadeh",
+      "name": "Shahid Fakhrizadeh",
+      "lines": [
+        "5"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-ghodousi",
+      "name": "Shahid Ghodousi",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-haghani",
+      "name": "Shahid Haghani",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-hemmat",
+      "name": "Shahid Hemmat",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-kolahdouz",
+      "name": "Shahid Kolahdouz",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-madani",
+      "name": "Shahid Madani",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-mahallati",
+      "name": "Shahid Mahallati",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-mofatteh",
+      "name": "Shahid Mofatteh",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-nejatollahi",
+      "name": "Shahid Nejatollahi",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": [
+        "6"
+      ]
+    },
+    {
+      "id": "shahid-rezaei",
+      "name": "Shahid Rezaei",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-sadr",
+      "name": "Shahid Sadr",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-sattari",
+      "name": "Shahid Sattari",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-sayyad",
+      "name": "Shahid Sayyad-e Shirazi",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-soleimani",
+      "name": "Shahid Sepahbod Ghasem Soleimani",
+      "lines": [
+        "5"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahid-zeynoddin",
+      "name": "Shahid Zeynoddin",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahr-e-aftab",
+      "name": "Shahr-e Aftab Exhibition",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahr-e-rey",
+      "name": "Shahr-e Rey",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahr-e-ziba",
+      "name": "Shahr-e Ziba",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahrak-e-azmayesh",
+      "name": "Shahrak-e Azmayesh",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahrak-e-ekbatan",
+      "name": "Shahrak-e Ekbatan",
+      "lines": [
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahrak-e-shariati",
+      "name": "Shahrak-e Shariati",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shahran",
+      "name": "Shahran",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shariati",
+      "name": "Doctor Shariati",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "sharif",
+      "name": "Sharif University",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shohada-ye-kan",
+      "name": "Shohada-ye Kan",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "shoush",
+      "name": "Shoush",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "sohrevardi",
+      "name": "Sohrevardi",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "tajrish",
+      "name": "Tajrish",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "taleghani",
+      "name": "Ayatollah Taleghani",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "tarasht",
+      "name": "Tarasht",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "tarbiat-modarres",
+      "name": "Tarbiat Modarres University",
+      "lines": [
+        "6",
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "teatr-e-shahr",
+      "name": "Teatr-e Shahr (City Theater)",
+      "lines": [
+        "3",
+        "4"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "tehranpars",
+      "name": "Tehranpars",
+      "lines": [
+        "2"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "towhid",
+      "name": "Towhid",
+      "lines": [
+        "4",
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "vardavard",
+      "name": "Vardavard",
+      "lines": [
+        "5"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "varzeshgah-e-azadi",
+      "name": "Azadi Sport Complex",
+      "lines": [
+        "5"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "varzeshgah-e-takhti",
+      "name": "Takhti Sport Complex",
+      "lines": [
+        "7"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "vavan",
+      "name": "Vavan",
+      "lines": [
+        "1"
+      ],
+      "planned_lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "yadegar-e-emam",
+      "name": "Yadegar-e Emam",
+      "lines": [
+        "6"
+      ],
+      "planned_lines": []
+    },
+    {
+      "id": "zamzam",
+      "name": "Zamzam",
+      "lines": [
+        "3"
+      ],
+      "planned_lines": []
+    }
+  ],
+  "edges": [
+    {
+      "a": "tajrish",
+      "b": "gheytariyeh",
+      "line": "1",
+      "min_seconds": 125,
+      "status": "open"
+    },
+    {
+      "a": "gheytariyeh",
+      "b": "shahid-sadr",
+      "line": "1",
+      "min_seconds": 145,
+      "status": "open"
+    },
+    {
+      "a": "shahid-sadr",
+      "b": "gholhak",
+      "line": "1",
+      "min_seconds": 155,
+      "status": "open"
+    },
+    {
+      "a": "gholhak",
+      "b": "shariati",
+      "line": "1",
+      "min_seconds": 135,
+      "status": "open"
+    },
+    {
+      "a": "shariati",
+      "b": "mirdamad",
+      "line": "1",
+      "min_seconds": 110,
+      "status": "open"
+    },
+    {
+      "a": "mirdamad",
+      "b": "shahid-haghani",
+      "line": "1",
+      "min_seconds": 125,
+      "status": "open"
+    },
+    {
+      "a": "shahid-haghani",
+      "b": "shahid-hemmat",
+      "line": "1",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "shahid-hemmat",
+      "b": "mosalla",
+      "line": "1",
+      "min_seconds": 130,
+      "status": "open"
+    },
+    {
+      "a": "mosalla",
+      "b": "shahid-beheshti",
+      "line": "1",
+      "min_seconds": 120,
+      "status": "open"
+    },
+    {
+      "a": "shahid-beheshti",
+      "b": "shahid-mofatteh",
+      "line": "1",
+      "min_seconds": 120,
+      "status": "open"
+    },
+    {
+      "a": "shahid-mofatteh",
+      "b": "haftom-e-tir",
+      "line": "1",
+      "min_seconds": 95,
+      "status": "open"
+    },
+    {
+      "a": "haftom-e-tir",
+      "b": "taleghani",
+      "line": "1",
+      "min_seconds": 100,
+      "status": "open"
+    },
+    {
+      "a": "taleghani",
+      "b": "darvazeh-dowlat",
+      "line": "1",
+      "min_seconds": 155,
+      "status": "open"
+    },
+    {
+      "a": "darvazeh-dowlat",
+      "b": "sadi",
+      "line": "1",
+      "min_seconds": 110,
+      "status": "open"
+    },
+    {
+      "a": "sadi",
+      "b": "emam-khomeini",
+      "line": "1",
+      "min_seconds": 120,
+      "status": "open"
+    },
+    {
+      "a": "emam-khomeini",
+      "b": "panzdah-e-khordad",
+      "line": "1",
+      "min_seconds": 145,
+      "status": "open"
+    },
+    {
+      "a": "panzdah-e-khordad",
+      "b": "khayyam",
+      "line": "1",
+      "min_seconds": 80,
+      "status": "open"
+    },
+    {
+      "a": "khayyam",
+      "b": "mohammadiyeh",
+      "line": "1",
+      "min_seconds": 150,
+      "status": "open"
+    },
+    {
+      "a": "mohammadiyeh",
+      "b": "shoush",
+      "line": "1",
+      "min_seconds": 85,
+      "status": "open"
+    },
+    {
+      "a": "shoush",
+      "b": "payaneh-jonoub",
+      "line": "1",
+      "min_seconds": 160,
+      "status": "open"
+    },
+    {
+      "a": "payaneh-jonoub",
+      "b": "shahid-bokharaei",
+      "line": "1",
+      "min_seconds": 145,
+      "status": "open"
+    },
+    {
+      "a": "shahid-bokharaei",
+      "b": "ali-abad",
+      "line": "1",
+      "min_seconds": 135,
+      "status": "open"
+    },
+    {
+      "a": "ali-abad",
+      "b": "javanmard-e-ghassab",
+      "line": "1",
+      "min_seconds": 135,
+      "status": "open"
+    },
+    {
+      "a": "javanmard-e-ghassab",
+      "b": "shahr-e-rey",
+      "line": "1",
+      "min_seconds": 150,
+      "status": "open"
+    },
+    {
+      "a": "shahr-e-rey",
+      "b": "palayeshgah",
+      "line": "1",
+      "min_seconds": 120,
+      "status": "open"
+    },
+    {
+      "a": "palayeshgah",
+      "b": "shahed",
+      "line": "1",
+      "min_seconds": 115,
+      "status": "open"
+    },
+    {
+      "a": "shahed",
+      "b": "haram-e-motahhar",
+      "line": "1",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "haram-e-motahhar",
+      "b": "kahrizak",
+      "line": "1",
+      "min_seconds": 145,
+      "status": "open"
+    },
+    {
+      "a": "shahed",
+      "b": "shahr-e-aftab",
+      "line": "1",
+      "min_seconds": 330,
+      "status": "open"
+    },
+    {
+      "a": "shahr-e-aftab",
+      "b": "vavan",
+      "line": "1",
+      "min_seconds": 300,
+      "status": "open"
+    },
+    {
+      "a": "vavan",
+      "b": "imam-khomeini-airport",
+      "line": "1",
+      "min_seconds": 280,
+      "status": "open"
+    },
+    {
+      "a": "imam-khomeini-airport",
+      "b": "parand",
+      "line": "1",
+      "min_seconds": 400,
+      "status": "open"
+    },
+    {
+      "a": "sadeghiyeh",
+      "b": "tarasht",
+      "line": "2",
+      "min_seconds": 160,
+      "status": "open"
+    },
+    {
+      "a": "tarasht",
+      "b": "sharif",
+      "line": "2",
+      "min_seconds": 135,
+      "status": "open"
+    },
+    {
+      "a": "sharif",
+      "b": "shademan",
+      "line": "2",
+      "min_seconds": 135,
+      "status": "open"
+    },
+    {
+      "a": "shademan",
+      "b": "navab",
+      "line": "2",
+      "min_seconds": 110,
+      "status": "open"
+    },
+    {
+      "a": "navab",
+      "b": "meydan-e-horr",
+      "line": "2",
+      "min_seconds": 120,
+      "status": "open"
+    },
+    {
+      "a": "meydan-e-horr",
+      "b": "emam-ali-university",
+      "line": "2",
+      "min_seconds": 125,
+      "status": "open"
+    },
+    {
+      "a": "emam-ali-university",
+      "b": "hasan-abad",
+      "line": "2",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "hasan-abad",
+      "b": "emam-khomeini",
+      "line": "2",
+      "min_seconds": 150,
+      "status": "open"
+    },
+    {
+      "a": "emam-khomeini",
+      "b": "mellat",
+      "line": "2",
+      "min_seconds": 110,
+      "status": "open"
+    },
+    {
+      "a": "mellat",
+      "b": "baharestan",
+      "line": "2",
+      "min_seconds": 150,
+      "status": "open"
+    },
+    {
+      "a": "baharestan",
+      "b": "darvazeh-shemiran",
+      "line": "2",
+      "min_seconds": 120,
+      "status": "open"
+    },
+    {
+      "a": "darvazeh-shemiran",
+      "b": "emam-hossein",
+      "line": "2",
+      "min_seconds": 160,
+      "status": "open"
+    },
+    {
+      "a": "emam-hossein",
+      "b": "shahid-madani",
+      "line": "2",
+      "min_seconds": 115,
+      "status": "open"
+    },
+    {
+      "a": "shahid-madani",
+      "b": "sabalan",
+      "line": "2",
+      "min_seconds": 145,
+      "status": "open"
+    },
+    {
+      "a": "sabalan",
+      "b": "fadak",
+      "line": "2",
+      "min_seconds": 80,
+      "status": "open"
+    },
+    {
+      "a": "fadak",
+      "b": "janbazan",
+      "line": "2",
+      "min_seconds": 155,
+      "status": "open"
+    },
+    {
+      "a": "janbazan",
+      "b": "sarsabz",
+      "line": "2",
+      "min_seconds": 110,
+      "status": "open"
+    },
+    {
+      "a": "sarsabz",
+      "b": "elm-o-sanat",
+      "line": "2",
+      "min_seconds": 130,
+      "status": "open"
+    },
+    {
+      "a": "elm-o-sanat",
+      "b": "shahid-bagheri",
+      "line": "2",
+      "min_seconds": 155,
+      "status": "open"
+    },
+    {
+      "a": "shahid-bagheri",
+      "b": "tehranpars",
+      "line": "2",
+      "min_seconds": 85,
+      "status": "open"
+    },
+    {
+      "a": "tehranpars",
+      "b": "farhangsara",
+      "line": "2",
+      "min_seconds": 110,
+      "status": "open"
+    },
+    {
+      "a": "ghaem",
+      "b": "shahid-mahallati",
+      "line": "3",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "shahid-mahallati",
+      "b": "aghdasiyeh",
+      "line": "3",
+      "min_seconds": 145,
+      "status": "open"
+    },
+    {
+      "a": "aghdasiyeh",
+      "b": "nobonyad",
+      "line": "3",
+      "min_seconds": 105,
+      "status": "open"
+    },
+    {
+      "a": "nobonyad",
+      "b": "hossein-abad",
+      "line": "3",
+      "min_seconds": 90,
+      "status": "open"
+    },
+    {
+      "a": "hossein-abad",
+      "b": "heravi",
+      "line": "3",
+      "min_seconds": 160,
+      "status": "open"
+    },
+    {
+      "a": "heravi",
+      "b": "shahid-zeynoddin",
+      "line": "3",
+      "min_seconds": 100,
+      "status": "open"
+    },
+    {
+      "a": "shahid-zeynoddin",
+      "b": "khajeh-abdollah",
+      "line": "3",
+      "min_seconds": 120,
+      "status": "open"
+    },
+    {
+      "a": "khajeh-abdollah",
+      "b": "shahid-sayyad",
+      "line": "3",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "shahid-sayyad",
+      "b": "shahid-ghodousi",
+      "line": "3",
+      "min_seconds": 80,
+      "status": "open"
+    },
+    {
+      "a": "shahid-ghodousi",
+      "b": "sohrevardi",
+      "line": "3",
+      "min_seconds": 145,
+      "status": "open"
+    },
+    {
+      "a": "sohrevardi",
+      "b": "shahid-beheshti",
+      "line": "3",
+      "min_seconds": 115,
+      "status": "open"
+    },
+    {
+      "a": "shahid-beheshti",
+      "b": "mirza-shirazi",
+      "line": "3",
+      "min_seconds": 135,
+      "status": "open"
+    },
+    {
+      "a": "mirza-shirazi",
+      "b": "meydan-e-jahad",
+      "line": "3",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "meydan-e-jahad",
+      "b": "meydan-e-vali-asr",
+      "line": "3",
+      "min_seconds": 90,
+      "status": "open"
+    },
+    {
+      "a": "meydan-e-vali-asr",
+      "b": "teatr-e-shahr",
+      "line": "3",
+      "min_seconds": 105,
+      "status": "open"
+    },
+    {
+      "a": "teatr-e-shahr",
+      "b": "moniriyeh",
+      "line": "3",
+      "min_seconds": 145,
+      "status": "open"
+    },
+    {
+      "a": "moniriyeh",
+      "b": "mahdiyeh",
+      "line": "3",
+      "min_seconds": 80,
+      "status": "open"
+    },
+    {
+      "a": "mahdiyeh",
+      "b": "rahahan",
+      "line": "3",
+      "min_seconds": 85,
+      "status": "open"
+    },
+    {
+      "a": "rahahan",
+      "b": "javadiyeh",
+      "line": "3",
+      "min_seconds": 115,
+      "status": "open"
+    },
+    {
+      "a": "javadiyeh",
+      "b": "zamzam",
+      "line": "3",
+      "min_seconds": 80,
+      "status": "open"
+    },
+    {
+      "a": "zamzam",
+      "b": "shahrak-e-shariati",
+      "line": "3",
+      "min_seconds": 110,
+      "status": "open"
+    },
+    {
+      "a": "shahrak-e-shariati",
+      "b": "abdol-abad",
+      "line": "3",
+      "min_seconds": 80,
+      "status": "open"
+    },
+    {
+      "a": "abdol-abad",
+      "b": "nemat-abad",
+      "line": "3",
+      "min_seconds": 115,
+      "status": "open"
+    },
+    {
+      "a": "nemat-abad",
+      "b": "azadegan",
+      "line": "3",
+      "min_seconds": 125,
+      "status": "open"
+    },
+    {
+      "a": "chaharbagh",
+      "b": "ayatollah-kashani",
+      "line": "4",
+      "min_seconds": 160,
+      "status": "planned"
+    },
+    {
+      "a": "ayatollah-kashani",
+      "b": "allameh-jafari",
+      "line": "4",
+      "min_seconds": 140,
+      "status": "planned"
+    },
+    {
+      "a": "allameh-jafari",
+      "b": "eram-e-sabz",
+      "line": "4",
+      "min_seconds": 120,
+      "status": "open"
+    },
+    {
+      "a": "eram-e-sabz",
+      "b": "shahrak-e-ekbatan",
+      "line": "4",
+      "min_seconds": 150,
+      "status": "open"
+    },
+    {
+      "a": "shahrak-e-ekbatan",
+      "b": "bimeh",
+      "line": "4",
+      "min_seconds": 100,
+      "status": "open"
+    },
+    {
+      "a": "bimeh",
+      "b": "meydan-e-azadi",
+      "line": "4",
+      "min_seconds": 125,
+      "status": "open"
+    },
+    {
+      "a": "meydan-e-azadi",
+      "b": "ostad-moin",
+      "line": "4",
+      "min_seconds": 120,
+      "status": "open"
+    },
+    {
+      "a": "ostad-moin",
+      "b": "doctor-habibollah",
+      "line": "4",
+      "min_seconds": 130,
+      "status": "open"
+    },
+    {
+      "a": "doctor-habibollah",
+      "b": "shademan",
+      "line": "4",
+      "min_seconds": 155,
+      "status": "open"
+    },
+    {
+      "a": "shademan",
+      "b": "towhid",
+      "line": "4",
+      "min_seconds": 105,
+      "status": "open"
+    },
+    {
+      "a": "towhid",
+      "b": "enghelab",
+      "line": "4",
+      "min_seconds": 85,
+      "status": "open"
+    },
+    {
+      "a": "enghelab",
+      "b": "teatr-e-shahr",
+      "line": "4",
+      "min_seconds": 95,
+      "status": "open"
+    },
+    {
+      "a": "teatr-e-shahr",
+      "b": "ferdowsi",
+      "line": "4",
+      "min_seconds": 105,
+      "status": "open"
+    },
+    {
+      "a": "ferdowsi",
+      "b": "darvazeh-dowlat",
+      "line": "4",
+      "min_seconds": 130,
+      "status": "open"
+    },
+    {
+      "a": "darvazeh-dowlat",
+      "b": "darvazeh-shemiran",
+      "line": "4",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "darvazeh-shemiran",
+      "b": "meydan-e-shohada",
+      "line": "4",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "meydan-e-shohada",
+      "b": "ebn-e-sina",
+      "line": "4",
+      "min_seconds": 160,
+      "status": "open"
+    },
+    {
+      "a": "ebn-e-sina",
+      "b": "nabard",
+      "line": "4",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "nabard",
+      "b": "pirouzi",
+      "line": "4",
+      "min_seconds": 110,
+      "status": "open"
+    },
+    {
+      "a": "pirouzi",
+      "b": "nirou-havaei",
+      "line": "4",
+      "min_seconds": 145,
+      "status": "open"
+    },
+    {
+      "a": "nirou-havaei",
+      "b": "shahid-kolahdouz",
+      "line": "4",
+      "min_seconds": 90,
+      "status": "open"
+    },
+    {
+      "a": "bimeh",
+      "b": "mehrabad-1-2",
+      "line": "4",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "mehrabad-1-2",
+      "b": "mehrabad-4-6",
+      "line": "4",
+      "min_seconds": 80,
+      "status": "open"
+    },
+    {
+      "a": "sadeghiyeh",
+      "b": "eram-e-sabz",
+      "line": "5",
+      "min_seconds": 170,
+      "status": "open"
+    },
+    {
+      "a": "eram-e-sabz",
+      "b": "varzeshgah-e-azadi",
+      "line": "5",
+      "min_seconds": 295,
+      "status": "open"
+    },
+    {
+      "a": "varzeshgah-e-azadi",
+      "b": "chitgar",
+      "line": "5",
+      "min_seconds": 255,
+      "status": "open"
+    },
+    {
+      "a": "chitgar",
+      "b": "iran-khodro",
+      "line": "5",
+      "min_seconds": 180,
+      "status": "open"
+    },
+    {
+      "a": "iran-khodro",
+      "b": "vardavard",
+      "line": "5",
+      "min_seconds": 285,
+      "status": "open"
+    },
+    {
+      "a": "vardavard",
+      "b": "garmdarreh",
+      "line": "5",
+      "min_seconds": 245,
+      "status": "open"
+    },
+    {
+      "a": "garmdarreh",
+      "b": "atmosfer",
+      "line": "5",
+      "min_seconds": 240,
+      "status": "open"
+    },
+    {
+      "a": "atmosfer",
+      "b": "karaj",
+      "line": "5",
+      "min_seconds": 215,
+      "status": "open"
+    },
+    {
+      "a": "karaj",
+      "b": "mohammad-shahr",
+      "line": "5",
+      "min_seconds": 300,
+      "status": "open"
+    },
+    {
+      "a": "mohammad-shahr",
+      "b": "golshahr",
+      "line": "5",
+      "min_seconds": 180,
+      "status": "open"
+    },
+    {
+      "a": "golshahr",
+      "b": "shahid-fakhrizadeh",
+      "line": "5",
+      "min_seconds": 245,
+      "status": "open"
+    },
+    {
+      "a": "shahid-fakhrizadeh",
+      "b": "shahid-soleimani",
+      "line": "5",
+      "min_seconds": 275,
+      "status": "open"
+    },
+    {
+      "a": "kohsar",
+      "b": "shohada-ye-kan",
+      "line": "6",
+      "min_seconds": 90,
+      "status": "open"
+    },
+    {
+      "a": "shohada-ye-kan",
+      "b": "shahran",
+      "line": "6",
+      "min_seconds": 90,
+      "status": "open"
+    },
+    {
+      "a": "shahran",
+      "b": "shahr-e-ziba",
+      "line": "6",
+      "min_seconds": 120,
+      "status": "open"
+    },
+    {
+      "a": "shahr-e-ziba",
+      "b": "ayatollah-kashani",
+      "line": "6",
+      "min_seconds": 95,
+      "status": "open"
+    },
+    {
+      "a": "ayatollah-kashani",
+      "b": "shahid-sattari",
+      "line": "6",
+      "min_seconds": 155,
+      "status": "open"
+    },
+    {
+      "a": "shahid-sattari",
+      "b": "ashrafi-esfahani",
+      "line": "6",
+      "min_seconds": 110,
+      "status": "open"
+    },
+    {
+      "a": "ashrafi-esfahani",
+      "b": "yadegar-e-emam",
+      "line": "6",
+      "min_seconds": 135,
+      "status": "open"
+    },
+    {
+      "a": "yadegar-e-emam",
+      "b": "marzdaran",
+      "line": "6",
+      "min_seconds": 135,
+      "status": "open"
+    },
+    {
+      "a": "marzdaran",
+      "b": "shahrak-e-azmayesh",
+      "line": "6",
+      "min_seconds": 110,
+      "status": "open"
+    },
+    {
+      "a": "shahrak-e-azmayesh",
+      "b": "tarbiat-modarres",
+      "line": "6",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "tarbiat-modarres",
+      "b": "karegar",
+      "line": "6",
+      "min_seconds": 80,
+      "status": "open"
+    },
+    {
+      "a": "karegar",
+      "b": "boostan-e-laleh",
+      "line": "6",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "boostan-e-laleh",
+      "b": "meydan-e-vali-asr",
+      "line": "6",
+      "min_seconds": 130,
+      "status": "open"
+    },
+    {
+      "a": "meydan-e-vali-asr",
+      "b": "shahid-nejatollahi",
+      "line": "6",
+      "min_seconds": 160,
+      "status": "open"
+    },
+    {
+      "a": "shahid-nejatollahi",
+      "b": "haftom-e-tir",
+      "line": "6",
+      "min_seconds": 130,
+      "status": "open"
+    },
+    {
+      "a": "haftom-e-tir",
+      "b": "bahar-shiraz",
+      "line": "6",
+      "min_seconds": 155,
+      "status": "open"
+    },
+    {
+      "a": "bahar-shiraz",
+      "b": "sarbaz",
+      "line": "6",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "sarbaz",
+      "b": "emam-hossein",
+      "line": "6",
+      "min_seconds": 110,
+      "status": "open"
+    },
+    {
+      "a": "emam-hossein",
+      "b": "meydan-e-shohada",
+      "line": "6",
+      "min_seconds": 100,
+      "status": "open"
+    },
+    {
+      "a": "meydan-e-shohada",
+      "b": "amir-kabir",
+      "line": "6",
+      "min_seconds": 145,
+      "status": "open"
+    },
+    {
+      "a": "amir-kabir",
+      "b": "hefdah-e-shahrivar",
+      "line": "6",
+      "min_seconds": 155,
+      "status": "open"
+    },
+    {
+      "a": "hefdah-e-shahrivar",
+      "b": "meydan-e-khorasan",
+      "line": "6",
+      "min_seconds": 80,
+      "status": "open"
+    },
+    {
+      "a": "meydan-e-khorasan",
+      "b": "shahid-rezaei",
+      "line": "6",
+      "min_seconds": 130,
+      "status": "open"
+    },
+    {
+      "a": "shahid-rezaei",
+      "b": "besat",
+      "line": "6",
+      "min_seconds": 100,
+      "status": "open"
+    },
+    {
+      "a": "besat",
+      "b": "kiyan-shahr",
+      "line": "6",
+      "min_seconds": 110,
+      "status": "open"
+    },
+    {
+      "a": "kiyan-shahr",
+      "b": "dowlat-abad",
+      "line": "6",
+      "min_seconds": 160,
+      "status": "open"
+    },
+    {
+      "a": "dowlat-abad",
+      "b": "cheshmeh-ali",
+      "line": "6",
+      "min_seconds": 130,
+      "status": "planned"
+    },
+    {
+      "a": "cheshmeh-ali",
+      "b": "ebn-e-babviyeh",
+      "line": "6",
+      "min_seconds": 95,
+      "status": "planned"
+    },
+    {
+      "a": "ebn-e-babviyeh",
+      "b": "meydan-e-abdolazim",
+      "line": "6",
+      "min_seconds": 145,
+      "status": "planned"
+    },
+    {
+      "a": "meydan-e-abdolazim",
+      "b": "haram-e-abdolazim",
+      "line": "6",
+      "min_seconds": 140,
+      "status": "planned"
+    },
+    {
+      "a": "meydan-e-ketab",
+      "b": "shahid-dadman",
+      "line": "7",
+      "min_seconds": 125,
+      "status": "open"
+    },
+    {
+      "a": "shahid-dadman",
+      "b": "meydan-e-sanat",
+      "line": "7",
+      "min_seconds": 90,
+      "status": "open"
+    },
+    {
+      "a": "meydan-e-sanat",
+      "b": "borj-e-milad",
+      "line": "7",
+      "min_seconds": 155,
+      "status": "open"
+    },
+    {
+      "a": "borj-e-milad",
+      "b": "boostan-e-goftegou",
+      "line": "7",
+      "min_seconds": 85,
+      "status": "open"
+    },
+    {
+      "a": "boostan-e-goftegou",
+      "b": "tarbiat-modarres",
+      "line": "7",
+      "min_seconds": 85,
+      "status": "open"
+    },
+    {
+      "a": "tarbiat-modarres",
+      "b": "modafean-e-salamat",
+      "line": "7",
+      "min_seconds": 105,
+      "status": "open"
+    },
+    {
+      "a": "modafean-e-salamat",
+      "b": "towhid",
+      "line": "7",
+      "min_seconds": 125,
+      "status": "open"
+    },
+    {
+      "a": "towhid",
+      "b": "navab",
+      "line": "7",
+      "min_seconds": 90,
+      "status": "open"
+    },
+    {
+      "a": "navab",
+      "b": "roudaki",
+      "line": "7",
+      "min_seconds": 140,
+      "status": "open"
+    },
+    {
+      "a": "roudaki",
+      "b": "komeyl",
+      "line": "7",
+      "min_seconds": 130,
+      "status": "open"
+    },
+    {
+      "a": "komeyl",
+      "b": "beryanak",
+      "line": "7",
+      "min_seconds": 135,
+      "status": "open"
+    },
+    {
+      "a": "beryanak",
+      "b": "helal-ahmar",
+      "line": "7",
+      "min_seconds": 115,
+      "status": "open"
+    },
+    {
+      "a": "helal-ahmar",
+      "b": "mahdiyeh",
+      "line": "7",
+      "min_seconds": 120,
+      "status": "open"
+    },
+    {
+      "a": "mahdiyeh",
+      "b": "mohammadiyeh",
+      "line": "7",
+      "min_seconds": 155,
+      "status": "open"
+    },
+    {
+      "a": "mohammadiyeh",
+      "b": "mowlavi",
+      "line": "7",
+      "min_seconds": 145,
+      "status": "open"
+    },
+    {
+      "a": "mowlavi",
+      "b": "meydan-e-ghiyam",
+      "line": "7",
+      "min_seconds": 130,
+      "status": "open"
+    },
+    {
+      "a": "meydan-e-ghiyam",
+      "b": "hefdah-e-shahrivar",
+      "line": "7",
+      "min_seconds": 100,
+      "status": "open"
+    },
+    {
+      "a": "hefdah-e-shahrivar",
+      "b": "chehel-tan-e-doulab",
+      "line": "7",
+      "min_seconds": 85,
+      "status": "open"
+    },
+    {
+      "a": "chehel-tan-e-doulab",
+      "b": "ahang",
+      "line": "7",
+      "min_seconds": 100,
+      "status": "open"
+    },
+    {
+      "a": "ahang",
+      "b": "basij",
+      "line": "7",
+      "min_seconds": 150,
+      "status": "open"
+    },
+    {
+      "a": "basij",
+      "b": "varzeshgah-e-takhti",
+      "line": "7",
+      "min_seconds": 145,
+      "status": "open"
+    }
+  ]
+}
