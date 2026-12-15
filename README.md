@@ -238,4 +238,4 @@ python -c "import sys, uuid, pytest; raise SystemExit(pytest.main(['-q','-p','no
 
 ## 7. Submission
 
-Follow the first page of the [project guide](MetroCrypt-Project-Guide.pdf) for the course's submission instructions.
+Follow the first page of the [project guide](MetroCrypto.pdf) for the course's submission instructions.
